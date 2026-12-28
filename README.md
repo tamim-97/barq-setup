@@ -3,12 +3,12 @@
 <img src="banner.png" width="100%" alt="Barq Setup — set up your drivers and apps in one click after a fresh Windows. For Windows 10 and 11.">
 
 <p>
-<a href="https://github.com/tamim-97/barq-setup/releases/latest/download/BarqSetup-Setup.exe"><img src="btn-download.png" height="46" alt="Download Barq Setup"></a>
+<a href="https://github.com/tamim-97/barq-setup/releases/latest/download/BarqSetup-Setup.exe"><img src="btn-download.png" height="46" alt="Download Tamim Barq"></a>
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="btn-key.png" height="46" alt="Get a key on Discord"></a>
 <a href="https://github.com/tamim-97/barq-setup/releases/latest"><img src="btn-new.png" height="46" alt="What's new"></a>
 </p>
 
-<p>Free to download. You just need an activation key to run it — grab one on <a href="https://discord.gg/KgVJQ3M3mH">Discord</a>.</p>
+<p><b>Barq Setup is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens all four sections.</p>
 
 <p>
 <a href="https://github.com/tamim-97/barq-setup/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-setup?label=version&color=0b6b63" alt="Latest version"></a>
@@ -20,6 +20,7 @@
 <a href="#drivers">Drivers</a> ·
 <a href="#apps">Apps</a> ·
 <a href="#restore">Restore point</a> ·
+<a href="#tools">Tools</a> ·
 <a href="#faq">FAQ</a> ·
 <a href="#contact">Contact</a>
 </p>
@@ -37,43 +38,41 @@
 
 1. **[Download the file](https://github.com/tamim-97/barq-setup/releases/latest/download/BarqSetup-Setup.exe)** and run it from your Downloads folder.
 2. If Windows shows a blue **SmartScreen** notice, click **More info** then **Run anyway**. It appears only because the app isn't paid-code-signed.
-3. Open **Barq Setup** and enter your activation key. No key yet? [Get one on Discord](https://discord.gg/KgVJQ3M3mH).
-4. Hit the big **Scan** button. Barq Setup checks your PC and shows what's missing — nothing is installed until you choose.
+3. Open **Tamim Barq** and start the free trial (30 minutes, once per computer), or enter your key. No key yet? [Get one on Discord](https://discord.gg/KgVJQ3M3mH).
+4. Press **Download** on Barq Setup and open it.
+5. Pick what you want and press **Start**. Nothing is installed until you choose.
 
-<div align="center"><img src="screen-scan.png" width="820" alt="Barq Setup home screen with the Scan button"></div>
+<div align="center"><img src="screen-scan.png" width="820" alt="The Install page of Barq Setup"></div>
 
-> Download Barq Setup from this page only. If you got the file from somewhere else, don't run it.
+> Download the program from this page only. If you got the file from somewhere else, don't run it.
 
-The app always keeps itself up to date — when a new version is out it updates before you continue.
+Updates arrive by themselves and are required. Have the earlier Barq Setup? Just update it: it moves you to Tamim Barq with your key, then removes the old app. Windows may ask for your approval once.
 
 <h2 id="drivers">Drivers</h2>
 
-After the scan, Barq Setup lists every device that has a **missing or outdated driver** and installs the latest one straight from Windows Update. No hunting on random driver sites.
-
-<div align="center"><img src="screen-results.png" width="820" alt="Scan results: drivers that need updating and apps ready to install"></div>
+Barq Setup finds devices with a **missing or broken driver** and installs what Windows Update has for them. For NVIDIA and AMD graphics cards it opens the official site.
 
 <h2 id="apps">Essential apps</h2>
 
-Pick the programs you want and Barq Setup installs them all in one go — browser, Discord, archiver, media player, games launcher and more. Each one is fetched from its official source.
+**28 apps in 8 groups**: Windows basics, browsers, chat, games, sound and video, tools, remote control and coding. Ready packs (basics, games, study, work) pick the right ones for you, and each app comes from its official source.
 
-- **Core:** Chrome, Discord, WinRAR, Steam, DirectX
-- **Optional:** VLC, 7‑Zip, Firefox, Visual C++ Redistributable, AnyDesk
+<div align="center"><img src="screen-results.png" width="820" alt="The apps in Barq Setup, in groups with their icons"></div>
 
 <h2 id="restore">Restore point</h2>
 
-Before it changes anything, Barq Setup creates a **Windows System Restore point**. If something ever feels off, you can roll your PC back to how it was.
+Turn on **Restore point first** and Barq Setup makes a Windows restore point before installing, as long as System Restore is on in Windows.
 
-<h2 id="running">While it runs</h2>
+<h2 id="tools">Tools</h2>
 
-A single progress ring shows exactly where things are — which driver or app is installing right now, and what's done.
+Make a restore point, back up your drivers, update installed apps, remove extra Windows apps, check the internet and see your PC information.
 
-<div align="center"><img src="screen-run.png" width="820" alt="Install progress with a progress ring"></div>
+<div align="center"><img src="screen-run.png" width="820" alt="The Tools page of Barq Setup"></div>
 
 <h2 id="faq">FAQ</h2>
 
 <details><summary><b>Do I need a key?</b></summary><br>
 
-Yes. The download is free, but you run the app with an activation key. Get one on [Discord](https://discord.gg/KgVJQ3M3mH). Each key works on one PC.
+The download is free, with a 30-minute trial. After that you need a key. Get one on [Discord](https://discord.gg/KgVJQ3M3mH). Each key works on one PC. An old Barq Setup key keeps opening this section until it ends.
 
 </details>
 
@@ -85,7 +84,7 @@ Because the app isn't paid-code-signed yet. Click **More info** then **Run anywa
 
 <details><summary><b>Does it change my system?</b></summary><br>
 
-It installs drivers from Windows Update and apps from their official sources — only the ones you select. It makes a System Restore point first, so you can always go back.
+It installs drivers from Windows Update and apps from their official sources — only the ones you select. It can make a restore point first.
 
 </details>
 
