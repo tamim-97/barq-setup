@@ -3,15 +3,15 @@
 <img src="banner.png" width="100%" alt="Barq Setup — set up your drivers and apps in one click after a fresh Windows. For Windows 10 and 11.">
 
 <p>
-<a href="https://github.com/tamim-97/barq-setup/releases/latest/download/BarqSetup-Setup.exe"><img src="btn-download.png" height="46" alt="Download Tamim Barq"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/TamimBarq-Setup.exe"><img src="btn-download.png" height="46" alt="Download Tamim Barq"></a>
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="btn-key.png" height="46" alt="Get a key on Discord"></a>
-<a href="https://github.com/tamim-97/barq-setup/releases/latest"><img src="btn-new.png" height="46" alt="What's new"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="btn-new.png" height="46" alt="What's new"></a>
 </p>
 
 <p><b>Barq Setup is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens all four sections.</p>
 
 <p>
-<a href="https://github.com/tamim-97/barq-setup/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-setup?label=version&color=0b6b63" alt="Latest version"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-mail?label=version&color=0b6b63" alt="Latest version"></a>
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-0b6b63" alt="Windows 10 and 11">
 </p>
 
@@ -36,7 +36,7 @@
 
 <h2 id="install">Install</h2>
 
-1. **[Download the file](https://github.com/tamim-97/barq-setup/releases/latest/download/BarqSetup-Setup.exe)** and run it from your Downloads folder.
+1. **[Download the file](https://github.com/tamim-97/barq-mail/releases/latest/download/TamimBarq-Setup.exe)** and run it from your Downloads folder.
 2. If Windows shows a blue **SmartScreen** notice, click **More info** then **Run anyway**. It appears only because the app isn't paid-code-signed.
 3. Open **Tamim Barq** and start the free trial (30 minutes, once per computer), or enter your key. No key yet? [Get one on Discord](https://discord.gg/KgVJQ3M3mH).
 4. Press **Download** on Barq Setup and open it.
