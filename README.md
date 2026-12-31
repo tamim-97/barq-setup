@@ -8,7 +8,7 @@
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="btn-new.png" height="46" alt="What's new"></a>
 </p>
 
-<p><b>Barq Setup is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens all four sections.</p>
+<p><b>Barq Setup is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens every section.</p>
 
 <p>
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-mail?label=version&color=0b6b63" alt="Latest version"></a>
